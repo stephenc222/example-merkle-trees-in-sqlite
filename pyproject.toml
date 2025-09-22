@@ -1,0 +1,10 @@
+[project]
+name = "example-merkle-trees-in-sqlite"
+version = "0.1.0"
+description = "Example Merkle trees stored in SQLite"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+example-merkle-proof = "print_proof:main"
+example-merkle-visualize = "visualize_tree:main"
